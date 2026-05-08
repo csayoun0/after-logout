@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INVESTMENT — Chang</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="profile-wrap">
+                    <img src="images/profile.jpg" alt="Chang" class="profile-img" id="profileImg">
+                    <div class="profile-fallback" id="pFallback"><i class="fas fa-user"></i></div>
+                </div>
+                <h1 class="site-title">Chang: After Logout Mode</h1>
+            </div>
+            <div class="header-divider"></div>
+        </header>
+        <main>
+            <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> 홈</a>
+            <div class="coming-soon">
+                <div class="coming-soon-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+                <h2>INVESTMENT</h2>
+                <p>관심 종목 포트폴리오 및 투자 아이디어를 정리할 공간입니다.<br>준비 중입니다.</p>
+            </div>
+        </main>
+    </div>
+    <script>
+        const img = document.getElementById('profileImg'), fb = document.getElementById('pFallback');
+        if (img && fb) { img.onerror = () => { img.style.display='none'; fb.style.display='flex'; }; }
+    </script>
+</body>
+</html>

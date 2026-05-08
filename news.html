@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>관심주식 — Chang</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="profile-wrap">
+                    <img src="images/profile.jpg" alt="Chang" class="profile-img" id="profileImg">
+                    <div class="profile-fallback" id="pFallback"><i class="fas fa-user"></i></div>
+                </div>
+                <h1 class="site-title">Chang: After Logout Mode</h1>
+            </div>
+            <div class="header-divider"></div>
+        </header>
+
+        <main>
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> 홈
+            </a>
+
+            <div class="page-title-row">
+                <i class="fas fa-pen page-title-icon"></i>
+                <h2 class="page-title">관심주식 등록하기</h2>
+            </div>
+
+            <div class="add-stock-row">
+                <input type="text" id="stockInput" class="stock-input"
+                       placeholder="종목코드 입력 (예: 005930)" maxlength="10">
+                <button id="addStockBtn" class="add-stock-btn">
+                    <i class="fas fa-plus"></i> 추가
+                </button>
+            </div>
+
+            <div id="stockList">
+                <!-- 관심종목 카드는 news.js 에서 렌더링됩니다 -->
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>
